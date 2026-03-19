@@ -1,0 +1,162 @@
+{
+  "nav": {
+    "home": "Home",
+    "activities": "Activities",
+    "about": "About",
+    "timeline": "Timeline",
+    "contact": "Contact"
+  },
+  "intro": {
+    "avatarAlt": "OurWilds Logo",
+    "title": "OurWilds",
+    "desc": "Outer Wilds Fan Convention<br>Summer 2027 · Hangzhou"
+  },
+  "activities": {
+    "title": "Activities",
+    "imgAlt": "Activity Image",
+    "viewDetail": "View Details",
+    "item1": {
+      "title": "Doujinshi Sales",
+      "desc": "A collection of original doujinshi from artists and writers across the country, covering various pairings and themes. Limited quantity, first come first served.",
+      "tags": ["Sales", "Doujinshi", "Artists"]
+    },
+    "item2": {
+      "title": "Cosplay Photography Zone",
+      "desc": "Carefully arranged Outer Wilds themed photography area with professional lighting and props. Welcome all cosers to come and capture beautiful moments.",
+      "tags": ["Cosplay", "Photography", "Interaction"]
+    },
+    "item3": {
+      "title": "Themed Games",
+      "desc": "Multiple Outer Wilds themed interactive games on site, including quizzes and treasure hunts. Participate to win exquisite merchandise gifts.",
+      "tags": ["Games", "Interaction", "Gifts"]
+    },
+    "item4": {
+      "title": "Creator Exchange",
+      "desc": "Inviting well-known fan creators to share their creative insights on site, providing a platform for exchange. Artists, writers, and cosers are all welcome to participate in discussions.",
+      "tags": ["Exchange", "Creators", "Sharing"]
+    },
+    "item5": {
+      "title": "Original Merchandise",
+      "desc": "Exclusive Outer Wilds themed merchandise, including badges, standees, keychains, etc. Each piece is carefully designed and worth collecting.",
+      "tags": ["Merchandise", "Sales", "Collection"]
+    },
+    "item6": {
+      "title": "On-site Lottery",
+      "desc": "Hourly lottery draws with rich prizes. Including limited edition merchandise, signed doujinshi, etc. Participate for a chance to win big prizes.",
+      "tags": ["Lottery", "Gifts", "Surprise"]
+    }
+  },
+  "activity1": {
+    "title": "Doujinshi Sales",
+    "desc": "Doujinshi sales is one of the core activities of OurWilds Only convention. We have gathered excellent artists and writers from all over the country to bring you original doujinshi covering various pairings and themes.<br><br>The on-site sales area will be divided into different theme zones, making it easy for everyone to quickly find their favorite works. All doujinshi are limited edition, first come first served, sold out until finished.<br><br>We encourage creators to communicate face-to-face with readers, and you can also get artist signatures and limited bonuses on site. Whether you are a creator or an enthusiast, you can find your own touch of emotion here.",
+    "imgAlt1": "Doujinshi Sales Main Image",
+    "imgAlt2": "Doujinshi Display 1",
+    "imgAlt3": "Doujinshi Display 2",
+    "imgAlt4": "Doujinshi Display 3",
+    "links": {
+      "contact": "Contact Us"
+    }
+  },
+  "activity2": {
+    "title": "Cosplay Photography Zone",
+    "desc": "The Cosplay Photography Zone is a themed area specially created for cosers and photography enthusiasts. We have carefully arranged multiple classic Outer Wilds scenes, including Timber Hearth, Brittle Hollow, the Hearthian Twins, and more.<br><br>On-site professional photography lighting, props, and background cloths are provided, supporting free shooting. We have also arranged professional photographers to be on site to provide shooting guidance and assistance for everyone.<br><br>Whether you are an experienced coser or trying for the first time, you can find the shooting angle that suits you here. Record your interstellar adventure moments!",
+    "imgAlt1": "Cosplay Photography Zone Main Image",
+    "imgAlt2": "Photography Zone Scene 1",
+    "imgAlt3": "Photography Zone Scene 2",
+    "imgAlt4": "Photography Zone Scene 3",
+    "links": {
+      "contact": "Contact Us"
+    }
+  },
+  "activity3": {
+    "title": "Themed Games",
+    "desc": "The Themed Games Experience Zone features multiple interactive games related to Outer Wilds, allowing everyone to relive the exciting moments of the game in a relaxed and happy atmosphere.<br><br>Game content includes: Interstellar Knowledge Quiz, Treasure Hunt Challenge, Puzzle Competition, Spaceship Simulation Driving, and more. Each game has different difficulty levels, suitable for participants of different levels.<br><br>Participating in games can earn points, and points can be exchanged for exquisite merchandise gifts. There's also a chance to win limited edition prizes! Come and challenge yourself!",
+    "imgAlt1": "Themed Games Main Image",
+    "imgAlt2": "Game Scene 1",
+    "imgAlt3": "Game Scene 2",
+    "imgAlt4": "Game Scene 3",
+    "links": {
+      "contact": "Contact Us"
+    }
+  },
+  "activity4": {
+    "title": "Creator Exchange",
+    "desc": "The Creator Exchange is a learning and sharing platform for fan creators. We have invited several well-known fan creators to share their creative insights and experiences on site.<br><br>Sharing content includes: drawing techniques, writing methods, fan creation concepts, copyright knowledge, and more. There is also a Q&A session on site where everyone can communicate face-to-face with creators.<br><br>Whether you are an artist, writer, or coser, you can participate in the discussion. This is an excellent opportunity for you to meet like-minded friends and improve your skills.",
+    "imgAlt1": "Creator Exchange Main Image",
+    "imgAlt2": "Exchange Scene 1",
+    "imgAlt3": "Exchange Scene 2",
+    "imgAlt4": "Exchange Scene 3",
+    "links": {
+      "contact": "Contact Us"
+    }
+  },
+  "activity5": {
+    "title": "Original Merchandise",
+    "desc": "The Original Merchandise Sales Zone brings you exclusively customized Outer Wilds themed merchandise. All merchandise is carefully designed with guaranteed quality.<br><br>Merchandise types include: badges, standees, keychains, stickers, T-shirts, canvas bags, and more. Each piece incorporates classic elements and scenes from the game.<br><br>Some merchandise is limited edition and only sold on site at the Only convention. Limited quantity, don't miss out if you like it!",
+    "imgAlt1": "Original Merchandise Main Image",
+    "imgAlt2": "Merchandise Display 1",
+    "imgAlt3": "Merchandise Display 2",
+    "imgAlt4": "Merchandise Display 3",
+    "links": {
+      "contact": "Contact Us"
+    }
+  },
+  "activity6": {
+    "title": "On-site Lottery",
+    "desc": "The On-site Lottery is one of the most popular segments of the Only convention! We have set up multiple lottery time slots with rich and diverse prizes.<br><br>Prizes include: limited edition merchandise, signed doujinshi, game merchandise, mystery grand prizes, and more. Just be on site to participate in the lottery, no additional purchase required.<br><br>Lottery time slots will be announced on site, please pay attention to the broadcast and announcements. Good luck to everyone, looking forward to you being the lucky one!",
+    "imgAlt1": "On-site Lottery Main Image",
+    "imgAlt2": "Lottery Scene 1",
+    "imgAlt3": "Lottery Scene 2",
+    "imgAlt4": "Lottery Scene 3",
+    "links": {
+      "contact": "Contact Us"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "content": "OurWilds is a fan convention themed around 'Outer Wilds', planned to be held in Hangzhou in the summer of 2027. We are dedicated to providing a platform for exchange, sharing, and showcasing for all players and creators who love this game. Here, you can find like-minded friends, share your creations, and experience the charm of the game. Let's explore together in the stars and find our own answers in the universe."
+  },
+  "timeline": {
+    "title": "Project Timeline",
+    "event1": {
+      "date": "2025-01",
+      "title": "Project Launch",
+      "desc": "OurWilds fan convention project officially launched, preparation work begins."
+    },
+    "event2": {
+      "date": "2025-06",
+      "title": "Creator Recruitment",
+      "desc": "Start recruiting artists, writers and other creators to participate in the project."
+    },
+    "event3": {
+      "date": "2026-01",
+      "title": "Venue Confirmation",
+      "desc": "Confirm Hangzhou venue, begin detailed planning."
+    },
+    "event4": {
+      "date": "2026-06",
+      "title": "Merchandise Production",
+      "desc": "Begin producing original merchandise and doujinshi."
+    },
+    "event5": {
+      "date": "2027-01",
+      "title": "Promotion",
+      "desc": "Fully launch promotional warm-up activities."
+    },
+    "event6": {
+      "date": "2027-07",
+      "title": "Convention Event",
+      "desc": "OurWilds Outer Wilds fan convention held in Hangzhou."
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "bilibili": "Bilibili",
+    "github": "GitHub",
+    "twitter": "Twitter",
+    "email": "Email"
+  },
+  "footer": {
+    "copyright": "© 2025-2027 OurWilds | Outer Wilds Fan Convention"
+  }
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OurWilds - 星际拓荒同人Only企划</title>
+  
+  <script>
+    const savedTheme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', savedTheme);
+  </script>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <nav>
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <img src="assets/images/01.png" alt="Rocket Icon" class="logo-icon">
+        <span class="logo-text">OurWilds</span>
+        <div class="logo-dot"></div>
+      </a>
+      
+      <div class="nav-actions">
+        <div class="nav-links">
+          <a href="#activities" data-i18n="nav.activities">活动内容</a>
+          <a href="#about" data-i18n="nav.about">关于我们</a>
+          <a href="#timeline" data-i18n="nav.timeline">时间轴</a>
+          <a href="#contact" data-i18n="nav.contact">联系我们</a>
+        </div>
+        
+        <div class="nav-controls">
+          <button class="control-btn lang-toggle" aria-label="Toggle Language">中文</button>
+          <button class="control-btn theme-toggle" aria-label="Toggle Theme">
+            <i class="fas fa-sun sun-icon"></i>
+            <i class="fas fa-moon moon-icon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="intro">
+    <div class="bg-decoration"></div>
+    <div class="container flex-center column">
+      <div class="avatar-container">
+        <img src="assets/images/Avatar.jpg" alt="Avatar" class="avatar" data-i18n="intro.avatarAlt">
+        <div class="avatar-glow"></div>
+      </div>
+      <h1 class="gradient-text" data-i18n="intro.title">OurWilds</h1>
+      <p class="subtitle" data-i18n="intro.desc">星际拓荒同人Only企划<br>2027年夏天 · 杭州</p>
+    </div>
+  </section>
+
+  <section id="activities" class="section-padding">
+    <div class="container">
+      <h2 data-i18n="activities.title">活动内容</h2>
+      <div class="activities-grid"></div>
+    </div>
+  </section>
+
+  <section id="about" class="section-padding">
+    <div class="container">
+      <h2 data-i18n="about.title">关于我们</h2>
+      <div class="about-content"></div>
+    </div>
+  </section>
+
+  <section id="timeline" class="section-padding">
+    <div class="container">
+      <h2 data-i18n="timeline.title">时间轴</h2>
+      <div class="timeline-container"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact section-padding">
+    <div class="container">
+      <h2 data-i18n="contact.title">Let's Connect</h2> 
+      <div class="contact-links"></div>
+    </div>
+  </section>
+
+  <footer data-i18n="footer.copyright">© 2025-2027 OurWilds | 星际拓荒同人Only企划</footer>
+
+  <div class="music-player">
+    <div class="radio-container">
+      <img src="assets/images/radio-player.svg" alt="Space Radio" class="radio-player">
+      <button class="music-btn play-btn" id="playBtn" aria-label="Play/Pause">
+        <i class="fas fa-play"></i>
+      </button>
+    </div>
+  </div>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
